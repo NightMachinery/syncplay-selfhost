@@ -98,7 +98,7 @@ Make sure TCP port `8999` (or your `SYNCPLAY_PORT`) is reachable on the server/f
 
 Edit `site/index.html` and run `./self_host.zsh render-site [url]` to regenerate the served page. Use the same URL and `SYNCPLAY_PORT` as the installation. This command works while viewers are connected.
 
-The macOS disk image and Windows x64 portable ZIP links follow the desktop fork's latest GitHub release. Homebrew installs the macOS cask from the NightMachinery tap. The Android link follows the Android fork's latest full SyncPlayU APK. Each link uses a stable asset filename. Downloads require access to GitHub.
+The macOS disk image, Windows x64 portable ZIP, and Windows x64 installer links follow the desktop fork's latest GitHub release. Homebrew installs the macOS cask from the NightMachinery tap. The Android link follows the Android fork's latest full SyncPlayU APK. Each link uses a stable asset filename. Downloads require access to GitHub.
 
 ## Selecting a SyncPlayU server release
 
